@@ -154,24 +154,23 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     flex: 1,
   },
-  searchIcon: { marginRight: 6 },
   searchInput: {
-    // flex: 1,
     fontSize: 16,
     color: "#000",
     paddingVertical: 4,
   },
 
-
-
-  // Post Header
   postHeader: {
     flexDirection: "row",
     justifyContent: "space-between",
     padding: 10,
     alignItems: "center",
   },
-  profileSection: { flexDirection: "row", alignItems: "center", gap: 12 },
+  profileSection: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12
+  },
   profilePic: {
     width: 60,
     height: 60,
@@ -182,32 +181,38 @@ const styles = StyleSheet.create({
     height: 40,
     borderRadius: 30,
   },
-  badge: {
-    position: "absolute",
-    bottom: -2,
-    right: -2,
-    backgroundColor: "#6A0DAD",
-    paddingHorizontal: 6,
-    paddingVertical: 2,
-    borderRadius: 12,
-    borderWidth: 2,
-    borderColor: "#fff",
+  
+  name: {
+    fontSize: 16,
+    fontWeight: "bold"
   },
-  badgeText: {
-    color: "#fff",
-    fontSize: 10,
+  designation: {
+    fontSize: 13,
+    color: "#555"
+  },
+  timeAgo: {
+    fontSize: 12,
+    color: "#777"
+  },
+  followBtn: {
+    color: "#0077B5",
     fontWeight: "bold",
-    letterSpacing: 0.5,
+    fontSize: 14
   },
-  name: { fontSize: 16, fontWeight: "bold" },
-  designation: { fontSize: 13, color: "#555" },
-  timeAgo: { fontSize: 12, color: "#777" },
-  followBtn: { color: "#0077B5", fontWeight: "bold", fontSize: 14 },
 
   postText: { fontSize: 16, paddingHorizontal: 12, paddingBottom: 10 },
 
-  imageSection: { position: "relative", marginHorizontal: 10, borderRadius: 8, overflow: "hidden" },
-  postImage: { width: "100%", height: 400, borderRadius: 8 },
+  imageSection: {
+    position: "relative",
+    marginHorizontal: 10,
+    borderRadius: 8,
+    overflow: "hidden"
+  },
+  postImage: {
+    width: "100%",
+    height: 400,
+    borderRadius: 8
+  },
   overlayTextContainer: {
     position: "absolute",
     bottom: 20,
@@ -231,7 +236,10 @@ const styles = StyleSheet.create({
     backgroundColor: "#fff",
   },
 
-  navLabel: { fontSize: 14, marginTop: 2 },
+  navLabel: {
+    fontSize: 14,
+    marginTop: 2
+  },
   navItem: {
     alignItems: "center",
     paddingBottom: 40,
@@ -261,18 +269,7 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: "#fff",
   },
-  hiringBadge: {
-    position: "absolute",
-    bottom: -6,
-    alignSelf: "center",
-    backgroundColor: "#7A1FA2",
-    paddingHorizontal: 14,
-    paddingVertical: 2,
-    borderRadius: 12,
-    borderWidth: 2,
-    borderColor: "#fff",
-    transform: [{ rotate: "-5deg" }],
-  },
+ 
   hiringText: {
     color: "#fff",
     fontSize: 11,
